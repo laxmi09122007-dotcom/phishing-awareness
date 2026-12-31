@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber Security Awareness Platform for Phishing</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Segoe UI,Arial,sans-serif}
+body{background:#f2f6fb;color:#1c2b3a;line-height:1.6}
+header{background:linear-gradient(135deg,#0b2545,#13518f);color:#fff;padding:12px 0;position:sticky;top:0;z-index:10}
+.nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:0 16px;flex-wrap:wrap}
+.nav h1{font-size:1.1rem}
+.nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:.95rem}
+.nav a:hover{text-decoration:underline}
+.hero{background:linear-gradient(135deg,#0b2545,#1a6fc4);color:#fff;text-align:center;padding:80px 20px}
+.hero h2{font-size:2.2rem;margin-bottom:12px}
+.hero p{max-width:700x;margin:0 auto 24px}
+.btn{display:inline-block;background:#ffb703;color:#222;border:none;padding:12px 26px;border-radius:6px;font-weight:600;cursor:pointer;text-decoration:none;font-size:1rem}
+.btn:hover{background:#ffa200}
+section{max-width:1100px;margin:auto;padding:50px 16px}
+section h2{color:#0b2545;margin-bottom:20px;border-left:6px solid #1a6fc4;padding-left:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border-radius:10px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card h3{color:#13518f;margin-bottom:8px}
+.mail{background:#fff;border:1px solid #ccd;border-radius:8px;padding:16px;margin-bottom:16px}
+.mail .hd{font-size:.9rem;color:#555;border-bottom:1px solid #eee;margin-bottom:8px;padding-bottom:6px}
+.mail .flag{background:#fff3cd;padding:2px 4px;border-radius:3px;cursor:pointer}
+.mail .flag.on{background:#ffd6d6;outline:1px solid #d00}
+.tip{display:none;background:#fdecea;border-left:4px solid #d00;padding:10px;margin-top:10px;font-size:.92rem}
+input[type=text]{width:100%;padding:12px;border:1px solid #aab;border-radius:6px;font-size:1rem;margin-bottom:12px}
+.result{margin-top:14px;padding:14px;border-radius:8px;display:none}
+.safe{background:#e3f6e8;border-left:5px solid #2a9d4b}
+.warn{background:#fff3cd;border-left:5px solid #e0a800}
+.danger{background:#fdecea;border-left:5px solid #d00}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid #aab;padding:12px;margin:8px 0;border-radius:6px;cursor:pointer;font-size:1rem}
+.opt:hover{background:#eef5ff}
+.opt.right{background:#d4f5dc;border-color:#2a9d4b}
+.opt.wrong{background:#fddede;border-color:#d00}
+.bar{height:10px;background:#dde;border-radius:6px;margin:10px 0 18px}
+.bar div{height:100%;background:#1a6fc4;border-radius:6px;width:0;transition:.3s}
+ul.list{padding-left:22px}
+footer{background:#0b2545;color:#cfe;text-align:center;padding:20px;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<header><div class="nav">
+<h1>🛡️ PhishAware</h1>
+<nav>
+<a href="#home">Home</a><a href="#learn">Learn</a><a href="#examples">Examples</a>
+<a href="#checker">Link Checker</a><a href="#quiz">Quiz</a><a href="#tips">Safety Tips</a><a href="#report">Report</a>
+</nav></div></header>
+
+<div class="hero" id="home">
+<h2>Cyber Security Awareness Platform for Phishing</h2>
+<p>Learn to recognise fake emails, SMS messages and websites, and protect your passwords, OTPs and money.</p>
+<a class="btn" href="#learn">Start Learning</a>
+<a class="btn" href="#quiz" style="margin-left:10px">Take the Quiz</a>
+</div>
+
+<section id="learn">
+<h2>What is Phishing?</h2>
+<p>Phishing is a cyberattack in which attackers pretend to be trusted organisations or people to trick you into sharing sensitive information such as passwords, banking details, OTPs and personal data.</p>
+<br>
+<div class="grid">
+<div class="card"><h3>📧 Email Phishing</h3><p>Fake emails that look like they come from banks, companies or colleagues and contain malicious links or attachments.</p></div>
+<div class="card"><h3>📱 Smishing (SMS)</h3><p>Fraud text messages about KYC updates, prizes or blocked accounts with a link to click.</p></div>
+<div class="card"><h3>📞 Vishing (Voice)</h3><p>Phone calls from fake bank or government officials who ask for OTP, PIN or card details.</p></div>
+<div class="card"><h3>🎯 Spear Phishing</h3><p>Targeted attacks using your name, job or personal details to appear genuine.</p></div>
+<div class="card"><h3>🌐 Fake Websites</h3><p>Clone sites with look-alike addresses that steal whatever you type into them.</p></div>
+<div class="card"><h3>💬 Social Media</h3><p>Fake profiles, fake offers and fake job messages on WhatsApp, Instagram and others.</p></div>
+</div>
+<br>
+<h3>Warning signs</h3>
+<ul class="list">
+<li>Urgent or threatening language ("Account blocked in 24 hours!")</li>
+<li>Requests for OTP, PIN, password or CVV</li>
+<li>Misspelled sender address or website name</li>
+<li>Generic greeting such as "Dear Customer"</li>
+<li>Unexpected attachments or shortened links</li>
+<li>Offers that are too good to be true</li>
+</ul>
+</section>
+
+<section id="examples">
+<h2>Spot the Phishing Clues</h2>
+<p>Click the highlighted parts of each sample message to see why they are suspicious.</p><br>
+
+<div class="mail">
+<div class="hd"><b>From:</b> <span class="flag" data-t="The sender domain 'secure-sbi-alerts.com' is not the bank's real domain. Banks use their official domain only.">support@secure-sbi-alerts.com</span><br>
+<b>Subject:</b> <span class="flag" data-t="Urgent subject lines create panic so you act without thinking.">URGENT: Your account will be blocked!</span></div>
+<p><span class="flag" data-t="Generic greeting. Real banks usually address you by name.">Dear Customer</span>, your KYC has expired. <span class="flag" data-t="Threat plus deadline is a classic pressure tactic.">Update within 24 hours or your account will be suspended.</span>
+Click here: <span class="flag" data-t="The link points to a fake site, not the bank. Always hover to see the real address.">http://sbi-kyc-update.xyz/login</span></p>
+<div class="tip"></div>
+</div>
+
+<div class="mail">
+<div class="hd"><b>SMS from:</b> <span class="flag" data-t="Random mobile number, not an official sender ID.">+91 98XXXXXX21</span></div>
+<p>Congratulations! You won <span class="flag" data-t="Unexpected prizes are bait. You cannot win a lottery you never entered.">₹25,00,000</span> in the lucky draw. Share your <span class="flag" data-t="Never share OTP, bank details or card numbers with anyone.">OTP and bank details</span> to claim now.</p>
+<div class="tip"></div>
+</div>
+</section>
+
+<section id="checker">
+<h2>Link Safety Checker</h2>
+<p>Paste a link to run a basic check for common suspicious patterns. This is an educational tool and does not replace antivirus software.</p><br>
+<input type="text" id="urlInput" placeholder="e.g. http://paypal-login.verify-account.xyz/update">
+<button class="btn" onclick="checkURL()">Check Link</button>
+<div class="result" id="urlResult"></div>
+</section>
+
+<section id="quiz">
+<h2>Awareness Quiz</h2>
+<div class="card">
+<div class="bar"><div id="qbar"></div></div>
+<div id="quizBox"></div>
+</div>
+</section>
+
+<section id="tips">
+<h2>Safety Tips</h2>
+<div class="grid">
+<div class="card"><h3>🔑 Strong Passwords</h3><p>Use long, unique passwords for every account. Use a password manager.</p></div>
+<div class="card"><h3>🔐 Enable MFA</h3><p>Turn on multi-factor authentication so a stolen password alone is not enough.</p></div>
+<div class="card"><h3>🔗 Check Before Clicking</h3><p>Hover over links, check the domain spelling and look for https.</p></div>
+<div class="card"><h3>🚫 Never Share OTP</h3><p>No bank or company will ever ask for your OTP, PIN or CVV.</p></div>
+<div class="card"><h3>🔄 Keep Software Updated</h3><p>Update your phone, browser and antivirus regularly.</p></div>
+<div class="card"><h3>📞 Verify Directly</h3><p>If unsure, call the official number printed on your card or the official website.</p></div>
+</div>
+</section>
+
+<section id="report">
+<h2>How to Report Phishing</h2>
+<div class="card">
+<ol class="list">
+<li>Do not click links, reply, or download attachments.</li>
+<li>Take a screenshot and save the sender details as evidence.</li>
+<li>In India, report cyber fraud on the National Cybercrime Reporting Portal: <b>cybercrime.gov.in</b>.</li>
+<li>For financial fraud, call the cybercrime helpline <b>1930</b> immediately and inform your bank.</li>
+<li>Change passwords of affected accounts and enable MFA.</li>
+<li>Report and block the sender in your email or messaging app.</li>
+</ol>
+</div>
+</section>
+
+<footer>
+Cyber Security Awareness Platform for Phishing · Dept. of CS&amp;E, Jain Institute of Technology, Davangere · 2026-2027<br>
+Team: Laxmi, Nandini B.K, Poornima, Likhitha M · Guide: Ms. G C Divya
+</footer>
+
+<script>
+document.querySelectorAll('.mail').forEach(m=>{
+  const tip=m.querySelector('.tip');
+  m.querySelectorAll('.flag').forEach(f=>{
+    f.addEventListener('click',()=>{
+      f.classList.toggle('on');
+      tip.style.display='block';
+      tip.innerHTML='🚩 '+f.dataset.t;
+    });
+  });
+});
+
+function checkURL(){
+  let u=document.getElementById('urlInput').value.trim().toLowerCase();
+  const box=document.getElementById('urlResult');
+  if(!u){return;}
+  let score=0,reasons=[];
+  let host=u.replace(/^[a-z]+:\/\//,'').split(/[\/?#]/)[0];
+  if(!u.startsWith('https://')){score+=1;reasons.push('Does not use HTTPS.');}
+  if(/^\d{1,3}(\.\d{1,3}){3}/.test(host)){score+=3;reasons.push('Uses an IP address instead of a domain name.');}
+  if(u.includes('@')){score+=2;reasons.push("Contains '@', which can hide the real destination.");}
+  if(u.length>75){score+=1;reasons.push('Very long URL.');}
+  if((host.match(/\./g)||[]).length>=3){score+=2;reasons.push('Many subdomains, a common disguise trick.');}
+  if((host.match(/-/g)||[]).length>=2){score+=1;reasons.push('Many hyphens in the domain.');}
+  if(/\.(xyz|top|tk|ml|ga|cf|click|work|gq)(\/|$)/.test(host+'/')){score+=2;reasons.push('Uses a TLD often abused for scams.');}
+  if(/(login|verify|update|secure|account|bank|kyc|otp|password|free|prize)/.test(u)){score+=2;reasons.push('Contains pressure or credential keywords (login, verify, kyc, etc.).');}
+  if(/(bit\.ly|tinyurl|goo\.gl|t\.co|cutt\.ly|is\.gd)/.test(host)){score+=2;reasons.push('Shortened link hides the real destination.');}
+  let cls,title;
+  if(score>=5){cls='danger';title='⛔ High risk: likely phishing';}
+  else if(score>=2){cls='warn';title='⚠️ Suspicious: be careful';}
+  else{cls='safe';title='✅ No obvious red flags found (still stay cautious)';}
+  box.className='result '+cls;
+  box.style.display='block';
+  box.innerHTML='<b>'+title+'</b> (risk score '+score+')<ul class="list">'+(reasons.map(r=>'<li>'+r+'</li>').join('')||'<li>No common phishing patterns detected.</li>')+'</ul>';
+}
+
+const Q=[
+{q:"You get an SMS saying your bank account will be blocked unless you click a link. What should you do?",o:["Click the link quickly","Reply with your details","Ignore it and contact the bank using its official number","Forward it to friends"],a:2,e:"Banks never threaten you through random links. Verify using official channels."},
+{q:"Who may ask for your OTP?",o:["Bank employee","Delivery agent","Customer care","Nobody"],a:3,e:"OTPs are private. No genuine organisation will ask for it."},
+{q:"Which URL is most likely fake?",o:["https://www.sbi.co.in","https://onlinesbi.sbi","http://sbi-secure-login.xyz","https://www.google.com"],a:2,e:"Hyphenated domain, odd .xyz ending and no HTTPS are warning signs."},
+{q:"What is smishing?",o:["Phishing through SMS","Phishing by phone call","A virus type","A firewall"],a:0,e:"Smishing means SMS phishing."},
+{q:"What does multi-factor authentication do?",o:["Makes the internet faster","Adds an extra layer beyond the password","Deletes spam","Blocks all ads"],a:1,e:"Even if a password is stolen, the second factor protects the account."},
+{q:"You receive an unexpected email attachment from an unknown sender. Best action?",o:["Open it to check","Download and scan later","Do not open; delete or report it","Forward it to colleagues"],a:2,e:"Unknown attachments may carry malware."},
+{q:"Where to report cyber fraud in India?",o:["cybercrime.gov.in / call 1930","Social media post","Ignore it","Reply to the scammer"],a:0,e:"Report quickly on the national portal or helpline 1930."}
+];
+let qi=0,score=0,answered=false;
+function showQ(){
+  const box=document.getElementById('quizBox');
+  document.getElementById('qbar').style.width=(qi/Q.length*100)+'%';
+  if(qi>=Q.length){
+    const p=Math.round(score/Q.length*100);
+    let msg=p>=80?'Excellent! You are phishing-aware 🎉':p>=50?'Good, but review the learning section.':'Please revisit the learning modules and try again.';
+    box.innerHTML='<h3>Quiz complete</h3><p style="font-size:1.4rem;margin:10px 0">Score: '+score+' / '+Q.length+' ('+p+'%)</p><p>'+msg+'</p><br><button class="btn" onclick="restart()">Retry</button>';
+    return;
+  }
+  answered=false;
+  const c=Q[qi];
+  box.innerHTML='<p><b>Question '+(qi+1)+' of '+Q.length+'</b></p><p style="margin:8px 0">'+c.q+'</p>'+
+  c.o.map((t,i)=>'<button class="opt" onclick="pick('+i+',this)">'+t+'</button>').join('')+'<p id="exp" style="margin-top:10px"></p>';
+}
+function pick(i,btn){
+  if(answered)return;answered=true;
+  const c=Q[qi];
+  const opts=document.querySelectorAll('.opt');
+  opts[c.a].classList.add('right');
+  if(i===c.a){score++;}else{btn.classList.add('wrong');}
+  document.getElementById('exp').innerHTML='💡 '+c.e+'<br><br><button class="btn" onclick="nextQ()">'+(qi===Q.length-1?'Finish':'Next')+'</button>';
+}
+function nextQ(){qi++;showQ();}
+function restart(){qi=0;score=0;showQ();}
+showQ();
+</script>
+</body>
+</html>
